@@ -1,0 +1,66 @@
+/* Общий фон окна */
+QWidget {
+    background-color: #180a3c;
+    color: #f8f9fa;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* Заголовок */
+QLabel#titleLabel {
+    font-size: 26px;
+    font-weight: bold;
+    color: #740a8f;
+}
+
+/* Счётчик */
+QLabel#counter {
+    font-size: 64px;
+    font-weight: bold;
+    color: #e6e3e3;
+    background-color: #251c41;
+    border: 2px solid #340274;
+    border-radius: 16px;
+    padding: 15px;
+}
+
+/* Смена цвета счётчика при достижении значения >= 10 */
+QLabel#counter[milestone="true"] {
+    color: #2e0937;
+    background-color: #5c1073;
+    border: 2px solid #743398;
+}
+
+/* Общие настройки кнопок */
+QPushButton {
+    font-size: 18px;
+    font-weight: bold;
+    border: none;
+    border-radius: 12px;
+    color: #ffffff;
+}
+
+/* Кнопка «Клик!» */
+QPushButton#clickBtn {
+    background-color: #2f056a;
+}
+
+QPushButton#clickBtn:hover {
+    background-color: #3c0f62;
+}
+
+QPushButton#clickBtn:pressed {
+    background-color: #27065d;
+}
+
+/* Кнопка «Сброс» */
+QPushButton#resetBtn {
+    background-color: #9e1946;
+}
+
+QPushButton#resetBtn:hover {
+    background-color: #c9184a;
+}
+
+QPushButton#resetBtn:pressed {
+    background-color: #640d14;
+}
